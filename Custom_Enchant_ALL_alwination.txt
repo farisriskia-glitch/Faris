@@ -1,0 +1,983 @@
+1.CUSTOM ENCHANT COMMON
+A. STRIKE
+Fungsi : Kesempatan untuk menyerang lawan menggunakan Petir
+Applies To : Trident
+Maxs Levels : III / 3
+
+B. SHUFFLE 
+Fungsi : Mengacak acak hotbar lawan
+Applies To : Armour / Helmet.Chestplate,Leggings,Boots
+Maxs Levels : III / 3
+
+C. AQUATIC
+Fungsi : Memberikan Effect permanen pernapasan air
+Applies To : Helmet
+Maxs Levels : I / 1
+
+D. AUTO SMELT
+Funsgi : Ore secara otomatis dilebur ketika ditambang / intinya langsung jadi, ga perlu dibakar lagi pakek furnace
+Applies To : Pickaxe
+Maxs Levels : III / 3
+
+E. CONFUSION
+Fungsi : Kesempatan untuk membuat korbanmu mual 
+Applies To : Axes
+Maxs Levels : III / 3
+
+F. ETHERAL
+Fungsi : Mendapatkan kecepatan saat membunuh monster / mob
+Applies To : Sword 
+Maxs Levels : III / 3
+
+G. EXSPERIENCE
+Fungsi : Kesempatan untuk mendapatkan xp dari mining
+Applies To : Tools / Pickaxe,Axe,Spade
+Maxs Levels : V / 5
+
+H. HASTE
+Fungsi : Memungkinkan anda mengayunkan alat lebih cepat
+Applies To : Tools / Pickaxe,Axe,Spade
+Maxs Levels : III /3 
+
+I. INSOMNIA
+Fungsi : Memberikan Kelambatan / Slowness, Ayunan lambat dan kebingungan / Confusion
+Applies To : Swords
+Maxs Levels : VII / 7
+
+J. LIGHTNING
+Fungsi : Kesempatan untuk menyambar petir ke lawan
+Applies To : Bows
+Maxs Levels : III / 3 
+
+K. OXYGENATE
+Fungsi : Mengisi ulang oksigen saat memecahkan blok di bawah air 
+Applies To : Pickaxe
+Maxs Levels : I / 1
+
+L. THUNDERING BLOW 
+Fungsi : Dapat menyebabkan efek smite/petir pada musuhmu
+Applies To : Swords
+Maxs Levels : III / 3
+
+M. GLOWING
+Fungsi : Memberikan penglihatan malam permanen / night vission
+Applies To : Helmet
+Maxs Levels : I / 1
+
+N. DECAPITATION
+Fungsi : Korban memiliki kemungkinan menjatuhkan kepala/head meraka hingga mati
+Applies To : Axes
+Maxs Levels : III / 3
+
+O. HEADLESS
+Fungsi : Korban memiliki kemungkinan menjatuhkan kepala/head meraka hingga mati
+Applies To : Swords
+Maxs Levels : III / 3
+
+P. OBLITERATE
+Fungsi : Extreme Knockback / Pukulan balik yang ekstrem
+Applies To : Swords
+Maxs Levels : V / 5
+
+Q. EPICNESS
+Fungsi : Memberikan partikel dan efek suara / tidak beguna untuk pvp
+Applies To : Swords 
+Maxs Levels : III / 3
+
+2. CUSTOM ENCHANT UNCOMMON
+
+A. LIFEBLOOM
+Fungsi : Menyembuhkan sekutu dan gencatan senjata sepenuhnya saat anda mati dalam radius 10 blok
+Applies To : Leggings
+Maxs Levels : V / 5
+
+B. FAMINE
+Fungsi : Kesempatan untuk memberi lawan anda efek lapar
+Applies To : Weapons / Swords , Axe
+Maxs Levels : IV / 4
+
+C. OBSIDIAN DESTROYER
+Fungsi : Kesempatan Langsung menghancurkan blok obsidian secara instant
+Applies To : Pickaxe
+Maxs Levels : V / 5
+
+D. BERSERK
+Fungsi : Peluang kekuatan dan mining fatigue 
+Applies To : Axes
+Maxs Levels : V / 5
+
+E. WARD
+Fungsi : Kesempatan untuk menyerap kerusakaan musuh / absorb enemy damage , dan menyembuhkanmu
+Applies To : Armour
+Maxs Levels : IV / 4
+
+F. CURSE 
+Fungsi : Memberikan kekuatan / Strenght, kelambatan / Slowness dan ketahanan / resistance pada hp rendah
+Applies To : Chestplate
+Maxs Levels : V / 5
+
+G. ENDERSHIFT
+Fungsi : memberikan peningkatan kecepatan / kesehatan pada hp rendah
+Applies To : Helmets, Boots
+Maxs Levels : III / 3
+
+H. EXPLOSIVE
+Fungsi : Panah Peledak / Exsplosive Arrows
+Applies To : Bows
+Maxs Levels : V / 5
+
+I. FEATHERWEIGHT
+Fungsi : kesempatan untuk memberikan ledakan tergesa-gesa
+Applies To : Swords
+Maxs Levels : III / 3
+
+J. MOLTEN
+Fungsi : kesempatan untuk membakar penyerang Anda
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : IV / 4
+
+K. RAVENOUS
+Fungsi : kesempatan untuk mendapatkan kembali rasa lapar saat bertempur
+Applies To : Axes
+Maxs Levels : IV / 4
+
+L. COMMANDER
+Fungsi : sekutu terdekat diberi kecepatan
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : V / 5
+
+M. SELF DESTRUCT
+Fungsi : ketika hampir mati, tnt muncul di sekitarmu untuk mengakhirimu dan menghapus item yang kamu jatuhkan
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : III / 3
+
+N. TELEPATHY
+Fungsi : secara otomatis menempatkan blok yang rusak oleh alat di inventory Anda
+Applies To : Tools / Pickaxe, Axe, Spade
+Maxs Levels : IV / 4
+
+O. SUSTAIN
+Fungsi : kesempatan untuk mendapatkan kembali rasa lapar saat dipukul
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : IV / 4
+
+P. SKILL SWIPE
+Fungsi : kesempatan untuk mencuri beberapa exp musuh Anda setiap kali Anda mendamagenya
+Applies To : Swords
+Maxs Levels : V / 5
+
+Q. PLAGUE CARRIER
+Fungsi : ketika hampir mati, memanggil creeper dan debuff untuk membalaskan dendammu
+Applies To : Leggings
+Maxs Levels : VIII / 8
+
+R. VIRUS
+Fungsi : melipatgandakan semua efek layu/wither dan racun pada target yang terkena
+Applies To : Bow
+Maxs Levels : IV / 4
+
+3. CUSTOM ENCHANT RARE
+
+A. IMPACT
+Fungsi : kesempatan untuk menggandakan kerusakan yang ditimbulkan
+Applies To : Trident
+Maxs Levels : IV / 4
+
+B. ANTI GRAVITY
+Fungsi : Lompatan Super / Super Jump
+Applies To : Boots
+Maxs Levels : III / 3
+
+C. ENDER SLAYER
+Fungsi : peningkatan kerusakan / damage yang diberikan pada enderman dan ender dragon
+Applies To : Swords, Axe
+Maxs Levels : V / 5
+
+D. REAPER
+Fungsi : kesempatan untuk memberikan lawan Anda layu / Wither dan kebutaan / Blindness sambil memberikan kerusakan / Damage
+Applies To : Axe
+Maxs Levels : IV / 4
+
+E. NETHER SLAYER
+Fungsi : meningkatkan kerusakan / damage yang diberikan pada api dan pigmen zombie
+Applies To : Weapon / Swords, Axe
+Maxs Levels : V / 5
+
+F. BLIND
+Fungsi : kemungkinan menyebabkan kebutaan / blindness saat menyerang
+Applies To : Swords
+Maxs Levels : III / 3
+
+G. SHACKLE
+Fungsi : seranganmu menarik massa / mob ke arahmu
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : II / 2
+
+H. EXECUTE
+Fungsi : Meningkatkan Damage saat target Anda memiliki hp rendah
+Applies To : Swords
+Maxs Levels : VII / 7
+
+I. FROZEN
+Fungsi : dapat menyebabkan lambatnya penyerang saat bertahan
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : III / 3
+
+J. PARALYZE
+Fungsi : memberikan efek petir dan peluang untuk perlambatan / slowness dan ayunan lambat / slow swinging
+Applies To : Swords
+Maxs Levels : IV / 4
+
+K. POISON
+Fungsi : kemungkinan memberikan efek racun
+Applies To : Weapon / Swords, Axe
+Maxs Levels : III / 3
+
+L. POISONED
+Fungsi : kesempatan untuk memberikan racun kepada penyerang Anda
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : IV / 4
+
+M. REFORGED
+Fungsi : melindungi daya tahan senjata dan peralatan, barang akan lebih lama rusak
+Applies To : Axe, Sword, Pickaxe, Spade
+Maxs Levels : X / 10
+
+N. SNARE
+Fungsi : kesempatan untuk memperlambat dan melelahkan musuh dengan projektil
+Applies To : Bow
+Maxs Levels : IV / 4
+
+O. SPRINGS
+Fungsi : memberikan dorongan lompatan / Gives Jump Boost
+Applies To : Boots
+Maxs Levels : III / 3
+
+P. STORMCALLER
+Fungsi : serangan PETIR pada pemain penyerang
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : IV / 4
+
+Q. DEMONFORGED
+Fungsi : meningkatkan kehilangan daya tahan pada armor musuh Anda
+Applies To : Swords
+Maxs Levels : IV / 4
+
+R. TRAP
+Fungsi : kesempatan untuk memberikan efek perlambatan / slowness yang ditingkatkan
+Applies To : Swords
+Maxs Levels : III / 3
+
+S. UNDEAD RUSE
+Fungsi : saat terkena, Anda memiliki kesempatan untuk memunculkan gerombolan zombie untuk mengalihkan perhatian dan membingungkan lawan Anda
+Applies To : Boots
+Maxs Levels : X / 10
+
+T. VENOM
+Fungsi : kesempatan untuk memberikan racun
+Applies To : Bow
+Maxs Levels : III / 3
+
+U. VOODOO
+Fungsi : memberi kesempatan untuk mengatasi kelemahan / weakness
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : VI / 6
+
+V. WITHER
+Fungsi : kesempatan untuk memberikan efek layu / wither
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : V / 5
+
+W. SMOKE BOMB
+Fungsi :  ketika Anda hampir mati, Anda akan memunculkan bom asap untuk mengalihkan perhatian musuh Anda
+Applies To : Helmet
+Maxs Levels : VIII / 8
+
+X. INFERNAL
+Fungsi : efek api yang eksplosif
+Applies To : Bow
+Maxs Levels : III / 3
+
+Y. PUMMEL
+Fungsi : kesempatan untuk memperlambat pemain musuh di sekitar untuk waktu yang singkat
+Applies To : Axe
+Maxs Levels : III / 3
+
+Z. SHOCKWAVE
+Fungsi : kesempatan untuk memukul mundur penyerang Anda saat darah Anda rendah
+Applies To : Chestplate
+Maxs Levels : V / 5
+
+A. VAMPIRE
+Fungsi : kesempatan untuk menyembuhkan Anda hingga 3hp beberapa detik setelah Anda menyerang
+Applies To : Swords
+Maxs Levels : III / 3
+
+B. FARCAST
+Fungsi : Peluang untuk mendorong mundur penyerang jarak dekat beberapa blok saat mereka mengenai Anda. Peningkatan peluang proccing saat darah Anda rendah
+Applies To : Bow
+Maxs Levels : V / 5
+
+C. GREATSWORD
+Fungsi : melipatgandakan kerusakan / damage terhadap pemain yang sedang menggunakan busur pada saat mereka terkena serangan
+Applies To : Swords
+Maxs Levels : V / 5
+
+D. HARDENED
+Fungsi : kesempatan untuk memulihkan daya tahan/ durability saat rusak kesempatan untuk memulihkan daya tahan saat rusak
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : III / 3
+
+E. ROCKET ESCAPE
+Fungsi : lepas landas ke udara ketika hp / darah rendah
+Applies To : Boots
+Maxs Levels : III / 3
+
+F. TRICKSTER
+Fungsi : saat terkena, Anda memiliki kesempatan untuk berteleportasi langsung ke belakang lawan dan mengejutkan mereka
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : VIII / 8
+
+G. HIJACK
+Fungsi : kesempatan untuk mengubah penjaga musuh yang dipanggil menjadi penjaga Anda sendiri saat mereka ditembak dengan panah
+Applies To : Bow
+Maxs Levels : IV / 4
+
+4. CUSTOM ENCHANT EPIC
+
+A. PLANTER
+Fungsi : tanam benih di area 3x3 dengan shift+klik kanan
+Applies To : Hoe
+Maxs Levels : III / 3
+
+B. JELLY LEGS
+Fungsi : kesempatan untuk meniadakan kerusakan / damage akibat jatuh
+Applies To : Boots
+Maxs Levels : III / 3
+
+C. RESTORE
+Fungsi : saat rusak, item memiliki peluang untuk kehilangan enchantment ini dan memperbaiki setengah dari daya tahannya
+Applies To : Pickaxe, Spade, Axe
+Maxs Levels : IV / 4
+
+D. TIMBER
+Fungsi : kesempatan untuk mematahkan pohon dalam satu pukulan
+Applies To : Axe
+Maxs Levels : III / 3
+
+E. PICKPOKET
+Fungsi : kesempatan untuk mencuri uang dalam game saat bertarung
+Applies To : Swords, Axe
+Maxs Levels : III / 3
+
+F. DISTANCE
+Fungsi : kesempatan untuk menjauhkan diri dari musuh-musuhmu
+Applies To : Swords, Axe
+Maxs Levels : IV / 4
+
+G. REINFORCED
+Fungsi : menerima lebih sedikit kerusakan/ damage saat dipukul dari belakang
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : IV / 4
+
+H. CLEAVE
+Fungsi : merusak / mendamage pemain dalam radius yang meningkat seiring dengan level enchant
+Applies To : Axe
+Maxs Levels : VII / 7
+
+I. ANGELIC 
+Fungsi :  darah bertambah ketika di pukul
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : V / 5
+
+J. ARROW LIFESTEAL
+Fungsi : kesempatan untuk mencuri darah lawan
+Applies To : Bow
+Maxs Levels : V / 5
+
+K. ARROW DEFLECT
+Fungsi : kesempatan untuk mencegah panah musuh memberikan kerusakan / damage
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : IV / 4
+
+L. ARROW BREAK
+Fungsi : kesempatan bagi anak panah untuk memantul dan tidak melukai Anda setiap kali Anda menggunakan kapak dengan enchantment ini di atasnya
+Applies To : Axe
+Maxs Levels : VI / 6
+
+M. ASSASIN
+Fungsi : Semakin dekat Anda dengan musuh, semakin besar kerusakan yang Anda berikan (hingga 1,25x). Namun, jika Anda berada lebih dari 2 blok jauhnya, kerusakan yang Anda berikan lebih sedikit dari biasanya.
+Applies To : Swords
+Maxs Levels : V / 5
+
+N. BLESSED
+Fungsi : kesempatan untuk menghilangkan debuff
+Applies To : Axe
+Maxs Levels : IV / 4
+
+O. CORRUPT
+Fungsi : memberikan kerusakan seiring waktu
+Applies To : Axe
+Maxs Levels : IV / 4
+
+P. RAGDOLL
+Fungsi : setiap kali Anda menerima kerusakan, Anda akan terdorong jauh ke belakang
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : IV / 4
+
+Q. BLOCK
+Fungsi : kesempatan untuk meniadakan serangan dan memberikan hingga 4 damage kembali
+Applies To : Swords
+Maxs Levels : III / 3
+
+R. DETONATE
+Fungsi : kesempatan untuk break area 3x3
+Applies To : Pickaxe, And Shovel
+Maxs Levels : IX / 9
+
+S. DODGE
+Fungsi : kesempatan untuk menghindari serangan musuh fisik, peningkatan peluang jika menyelinap
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : V / 5
+
+T. ENRAGE
+Fungsi : menghasilkan lebih banyak kerusakan / damage pada hp / darah rendah
+Applies To : Swords
+Maxs Levels : III / 3
+
+U. GUARDIANS
+Fungsi : kesempatan untuk memunculkan iron golem untuk membantu dan mengawasi Anda
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : X / 10
+
+V. ICE ASPECT
+Fungsi : peluang menyebabkan efek lambat / slowness pada musuh Anda
+Applies To : Swords
+Maxs Levels : III / 3
+
+W. IMPLANTS
+Fungsi : kesempatan untuk secara pasif menyembuhkan +1 kesehatan / darah dan memulihkan +1 rasa lapar setiap beberapa detik
+Applies To : Helmet
+Maxs Levels : III / 3
+
+X. OBSIDIANSHIELD
+Fungsi : memberikan effect kebal api secara permanent
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : I / 1
+
+Y. DEMONIC
+Fungsi : kesempatan untuk menghilangkan effect api dari musuh Anda
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : III / 3
+
+Z. PIERCING
+Fungsi :menimbulkan lebih banyak damage
+Applies To : Bow
+Maxs Levels : V / 5
+
+A. MARKSMAN
+Fungsi : meningkatkan damage yang dihasilkan dengan bow
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : IV / 4
+
+B. DISAPPEAR
+Fungsi : kesempatan untuk menjadi tidak terlihat saat darah rendah
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : IV / 4
+
+C. DISINTEGRATE
+Fungsi : kesempatan untuk memberikan damage durability ekstra ke semua armor musuh dengan setiap serangan
+Applies To : Swords
+Maxs Levels : IV / 4
+
+D. DOMINATE
+Fungsi : kesempatan untuk melemahkan pemain musuh saat diserang, menyebabkan mereka memberikan lebih sedikit damage
+Applies To : Swords
+Maxs Levels : IV / 4
+
+E. ARSONIST
+Fungsi : kesempatan untuk memberikan lebih banyak damage saat terbakar
+Applies To : Swords
+Maxs Levels : III / 3
+
+F. ENDER WALKER
+Fungsi : kesempatan untuk menyembuhkan wither dan racun saat diserang dan menyembuhkan pada level yang tinggi
+Applies To : Boots
+Maxs Levels : V / 5
+
+G. EAGLE EYE
+Fungsi : kesempatan untuk memberikan 1-4 damage / kerusakan daya tahan / durability ke semua bagian armor pemain musuh
+Applies To : Bow
+Maxs Levels : V / 5
+
+H. ANNIHILATE
+Fungsi : hancurkan armor lawanmu lebih cepat!
+Applies To : Axe
+Maxs Levels : VI / 6
+
+I. HEAVY
+Fungsi : mengurangi kerusakan /damage dari busur / bow  musuh sebesar 2% per level
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : V / 5
+
+J. HELLFIRE
+Fungsi : semua anak panah / arrow yang ditembakkan akan berubah menjadi bola api yang meledak saat bersentuhan dengan musuh 
+Applies To : Bow
+Maxs Levels : V / 5
+
+K. LONGBOW
+Fungsi : Sangat meningkatkan kerusakan / damage yang diberikan kepada pemain musuh yang memiliki busur di tangan mereka
+Applies To : Bow
+Maxs Levels : IV / 4
+
+L. TANK
+Fungsi : peluang untuk mengurangi kerusakan / damage dari kapak musuh sebesar 2% per level
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : IV / 4
+
+M. UNFOCUS
+Fungsi : kesempatan untuk mengalihkan fokus pemain target, mengurangi kerusakan / damage busur yang keluar sebesar 50% hingga 10 detik
+Applies To : Bow
+Maxs Levels : V / 5
+
+N. VALOR
+Fungsi : kesempatan untuk mengurangi kerusakan / damage yang masuk saat menggunakan pedang hingga 22% pada level maksimal
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : V / 5
+
+O. PACIFY
+Fungsi : kesempatan untuk menenangkan / pacify target Anda, memberikan 1-4 kerusakan / damage dan menghentikan serangan mereka berikutnya pada Anda
+Applies To : Bow
+Maxs Levels : IV / 4
+
+P. METAPHYSICAL
+Fungsi : kesempatan untuk menyembuhkan sembuh dari kelambatan / slowness saat diserang. pada level maksimal, Anda hanya akan terpengaruh sekitar 10% dari waktu
+Applies To : Boots
+Maxs Levels : IV / 4
+
+Q. CREEPER ARMOR
+Fungsi : kesempatan untuk kebal terhadap kerusakan / damage ledakan, pada level yang lebih tinggi Anda memiliki kesempatan untuk menyembuhkan darah / heal
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : III / 3
+
+R. SPIRITS
+Fungsi : kesempatan untuk memunculkan blaze yang menyembuhkan diri sendiri dan sekutu Anda dalam pertempuran
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : X / 10
+
+S. BLEED
+Fungsi : menerapkan tumpukan pendarahan ke musuh yang mengurangi kecepatan gerakan mereka
+Applies To : Axe
+Maxs Levels : VI / 6
+
+T. HARVEST
+Fungsi : kesempatan panen di area 3x3
+Applies To : Hoe
+Maxs Levels : IX / 9
+
+5. CUSTOM ENCHANT LEGENDARY
+
+A. TWINGE
+Fungsi : membuat musuhmu berdarah, jika terkena serangan jarak dekat
+Applies To : Trident
+Maxs Levels : IV / 4
+
+B. LAVA WALKER 
+Fungsi : Berjalan diatas lava
+Applies To : Boots
+Maxs Levels : I
+
+C. IMPALE
+Fungsi : kesempatan untuk memberikan sejumlah besar kerusakan / damage pada lawan Anda, menyebabkan kelambatan 5 / slowness 5 untuk beberapa waktu
+Applies To : Bow
+Maxs Levels : IV / 4
+
+D. PROTECTION
+Fungsi : secara otomatis menyembuhkan dan menyembuhkan semua sekutu faksi terdekat
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : V / 5
+
+E. TORRENT
+Fungsi : memberikan peningkatan kerusakan / damage saat berada di air
+Applies To : Boots
+Maxs Levels : IV / 4
+
+F. JUDGEMENT
+Fungsi : peluang untuk memberikan kerusakan / damge racun pada target Anda dan menambahkan regenerasi pada diri Anda sendiri
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : V / 5
+
+G. SURPRISE
+Fungsi : kesempatan untuk berteleportasi ke belakang lawan dan mengejutkan mereka
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : IV / 4
+
+H. STUN
+Fungsi : kesempatan untuk memperlambat lawan, membuat mereka merasa lemah / stun , dan menghilangkan kelambatan / slowness dari Anda
+Applies To : Weapons / Axe, Sword
+Maxs Levels : III / 3
+
+I. UNHOLY
+Fungsi : kesempatan untuk memberikan kelemahan / weakness dan layu / wither pada penyerang Anda
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : V / 5
+
+J. QUIVER 
+Fungsi : kesempatan untuk melemparkan penyerang Anda ke udara
+Applies To : Boots
+Maxs Levels : VI / 6
+
+K. FAT
+Fungsi : peluang untuk menerima peningkatan negasi kerusakan / damage saat rusak, serta penyerapan pada level yang lebih tinggi
+Applies To : Chestplate
+Maxs Levels : VI / 6
+
+L. HEX
+Fungsi : Setelah target terkena hex, sebagian dari semua kerusakan yang keluar akan berkurang. 3-7 kerusakan akan dipantulkan kembali kepada mereka
+Applies To : Axe
+Maxs Levels : IV / 4
+
+M. BARBARIAN 
+Fungsi : kesempatan untuk menimbulkan lebih banyak kerusakan / damage kapak
+Applies To : Axe
+Maxs Levels : IV / 4
+
+O. CLARITY
+Fungsi : menyembuhkan kebutaan / blindness saat diserang
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : III / 3
+
+P. DEATHBRINGER
+Fungsi : kesempatan untuk memberikan kerusakan / damage ganda
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : III / 3
+
+Q. DOUBLE STRIKE
+Fungsi : kesempatan untuk menyerang dua kali
+Applies To : Swords
+Maxs Levels : III / 3
+
+R. DRUNK
+Fungsi : ayunan lambat dengan kesempatan untuk mendapatkan kekuatan
+Applies To : Helmet
+Maxs Levels : IV / 4
+
+S. ENLIGHTED
+Fungsi : dapat menyembuhkan hati sambil menerima kerusakan / damage
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : III / 3
+
+T. GEARS
+Fungsi : kecepatan tambahan saat dilengkapi / di pakai 
+Applies To : Boots
+Maxs Levels : III / 3
+
+U. KILL AURA
+Fungsi : kesempatan untuk membunuh beberapa monster/nin dalam satu tumpukan setiap kejadian kematian
+Applies To : Swords
+Maxs Levels : V / 5
+
+V. INQUISITIVE
+Fungsi : kesempatan untuk meningkatkan exp yang didapat dari mobs / monster [not player / enemy]
+Applies To : Swords
+Maxs Levels : IV / 4
+
+W. INVERSION 
+Fungsi : kerusakan / damage yang diberikan kepadamu memiliki peluang untuk diblokir dan menyembuhkanmu sebesar 1-5 hp
+Applies To : Swords
+Maxs Levels : IV / 4
+
+X. LIFESTEAL
+Fungsi : kesempatan untuk mencuri kesehatan saat menyerang
+Applies To : Swords
+Maxs Levels : V / 5
+
+Y. OVERLOAD
+Fungsi : peningkatan permanen di hati [menambah hearts]
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : III / 3
+
+Z. RAGE
+Fungsi : untuk setiap serangan kombo yang kamu daratkan, peluang untuk memberikan 0,5 kerusakan / damage jantung / hearts per kombo ke lawanmu. hingga 5 serangan kombo maksimal
+Applies To : Weapons / Axe, Sword
+Maxs Levels : VI / 6
+
+A. SILENCE
+Fungsi : kesempatan untuk menghentikan aktivasi enchant armor kustom musuh Anda
+Applies To : Swords
+Maxs Levels : IV / 4
+
+B. ARMORED
+Fungsi : mengurangi kerusakan / damage dari pedang musuh sebesar 2% per level
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : IV / 4
+
+C. EXTERMINATOR
+Fungsi : saat diserang, peluang untuk menonaktifkan sementara kemampuan musuh untuk menggunakan undead ruse, guardians, dan spirits
+Applies To : Leggings
+Maxs Levels : III / 3
+
+D. BLACKSMITH
+Fungsi : [kesempatan untuk menyembuhkan armor yang paling rusak sebesar 1-2 daya tahan setiap kali kamu mengenai pemain], tetapi ketika itu terjadi, seranganmu hanya akan memberikan 50% dari kerusakan normal
+Applies To : Axe
+Maxs Levels : V / 5
+
+E. ABIDING
+Fungsi : alat dengan enchant ini menjadi tidak bisa dipecahkan
+Applies To : Tools / Pickaxe, Axe, Spade
+Maxs Levels : I / 1
+
+F. DEVOUR
+Fungsi : kesempatan untuk melipatgandakan kerusakan / damage yang diberikan kepada pemain dengan tumpukan pendarahan aktif
+Applies To : Axe
+Maxs Levels : IV / 6
+
+G. DIMINISH
+Fungsi : ketika efek ini aktif, serangan berikutnya yang diberikan kepadamu tidak dapat memberikan lebih dari (jumlah total kerusakan / 2) yang kamu terima dari serangan sebelumnya
+Applies To : Chestplate
+Maxs Levels : IV / 6
+
+H. DISARMOR
+Fungsi :peluang kecil untuk menghilangkan satu bagian armor dari musuh Anda saat darah mereka rendah
+Applies To : Swords
+Maxs Levels : VIII / 8
+
+I. DEATH GOD
+Fungsi : erangan yang meningkatkan hp Anda menjadi (level+4) hati atau lebih rendah memiliki peluang untuk menyembuhkan Anda sebesar (level+5) hati sebagai gantinya
+Applies To : Helmet
+Maxs Levels : III / 3
+
+J. INSANITY
+Fungsi : kamu mengayunkan kapakmu seperti orang gila. Kesempatan untuk melipatgandakan kerusakan terhadap pemain yang sedang menggunakan pedang pada saat mereka terkena serangan
+Applies To : Axe
+Maxs Levels : VIII / 8
+
+K. SNIPER
+Fungsi : headshots dengan projektil menghasilkan damage hingga 3,5x
+Applies To : Bow
+Maxs Levels : V / 5
+
+L. DESTRUCTION
+Fungsi : kesempatan untuk memberikan kerusakan / damage dan melemahkan semua musuh di sekitar saat diserang
+Applies To : Helmet
+Maxs Levels : V / 5
+
+6. CUSTOM ENCHANT MYTHIC
+
+A. INSANITY
+Fungsi : Kamu mengayunkan pedangmu seperti orang gila. Peluang untuk melipatgandakan kerusakan terhadap pemain yang sedang menggunakan pedang saat mereka terkena. Membutuhkan Insanity VIII untuk diterapkan (CE Legends)
+Applies To : Axe
+Maxs Levels : VIII / 8
+
+B. MEGA HEAVY
+Fungsi : Peluang untuk mengurangi kerusakan dari busur musuh sebanyak 10% ditambah 2% per level. Memerlukan Heavy V untuk menerapkannya [ce epic]
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : V / 5
+
+C. BEWITCHED HEX
+Fungsi : Setelah target terkena kutukan, sebagian dari semua kerusakan yang mereka keluarkan berkurang. Saat diserang, mereka menerima kerusakan ekstra. Membutuhkan kutukan IV untuk menerapkannya.[Ce Legend]
+Applies To : Axe
+Maxs Levels : IV / 4
+
+D. MIGHTY CLEAVE
+Fungsi : Peluang untuk memberikan hingga 8 kerusakan dalam radius hingga 4 blok. Membutuhkan Cleave VII untuk menerapkannya. [Ce Epic]
+Applies To : Axe
+Maxs Levels : V / 5
+
+E. MIGHTY CACTUS
+Fungsi : Enchantment heroik. berkesempatan untuk menghentikan serangan musuh dan melukai penyerang Anda, tetapi tidak memengaruhi daya tahan Anda. memerlukan Cactus II untuk menerapkannya.[Ce Rare]
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : II / 2
+
+F. GUIDED ROCKET ESCAPE 
+Fungsi : Kesempatan untuk melesat ke udara saat HP rendah dan terbang sebentar selama (level x 1detik). Membutuhkan Rocket Escape III untuk diterapkan.[Ce Rare]
+Applies To : Boots
+Maxs Levels : III / 3
+
+G. SOUL HARDENED
+Fungsi : Peluang hingga 50% untuk memblokir jebakan jiwa musuh, armor menerima kerusakan daya tahan yang lebih sedikit. Membutuhkan Hardened III untuk menerapkannya. [Ce Rare]
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : III / 3
+
+H. POLYMORPHIC METHAPHYSICAL
+Fungsi : Kesempatan untuk pulih dari kelambatan saat diserang. Membutuhkan Metaphysical IV untuk diaplikasikan. [Ce Epic]
+Applies To : Boots
+Maxs Levels : IV / 4
+
+I. REINFORCED TANK
+Fungsi : Mengurangi kerusakan kapak musuh sebesar 6% + 2% per level. Membutuhkan Tank IV untuk menerapkannya. [Ce Epic]
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : IV / 4
+
+J. EPIDEMIC CARRIER
+Fungsi : Saat hampir mati, ada kesempatan untuk memanggil creeper dan debuff untuk membalas dendam. Membutuhkan Plague Carrier VIII untuk menggunakannya. [Ce Uncommon]
+Applies To : Leggings
+Maxs Levels : VIII / 8
+
+K. GODLY OVERLOAD
+Fungsi : Enchant Heroik. Peningkatan permanen yang sangat besar pada hati. Membutuhkan pesona Overload III pada item untuk menerapkannya. [Ce Legendary]
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : III / 3
+
+L. REFLECTIVE BLOCK
+Fungsi : Enchant Heroik. Kesempatan untuk meniadakan kerusakan yang masuk secara signifikan atau sepenuhnya saat memblokir, dan untuk memantulkan serangan yang masuk kembali ke penyerang, baik Anda memblokir atau tidak. Membutuhkan Blok III untuk diterapkan. [Ce Epic]
+Applies To : Swords
+Maxs Levels : III / 3
+
+M. MASTER INQUISITIVE
+Fungsi : Enchant Heroik.Peluang untuk meningkatkan Exp yang didapat dari monster secara signifikan. Membutuhkan enchantment Inquisitive IV pada item untuk memakainya. [Ce Legendary]
+Applies To : Swords
+Maxs Levels : IV / 4
+
+N. PLANETARY DEATHBRINGER
+Fungsi : Enchant Heroik. Peluang lebih besar untuk memberikan damage 1,5x lipat. Membutuhkan enchantment Deathbringer III pada item untuk memakainya. [Ce Legendary]
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : III / 3
+
+O. DIVINE ENLIGHTED
+Fungsi : Enchant Heroik. Peluang tinggi untuk menyembuhkan banyak HP saat menerima kerusakan / damage. Membutuhkan enchant Enlighted III pada item untuk memakainya. [Ce Legendary]
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : III / 3
+
+P. LETHAL SNIPER
+Fungsi : Enchant Heroik. meningkatkan peluang headshot dan menggandakan damage hingga 4,5x. membutuhkan enchantment Sniper V pada item untuk memakainya.[Ce Legendary]
+Applies To : Bow
+Maxs Levels : V / 5
+
+Q. ATOMIC DETONATE
+Fungsi : Enchant Heroik. Memanggil ledakan 7x7 di sekitar blok apa pun yang Anda hancurkan. Membutuhkan enchant Detonate IX pada item untuk memakainya. [Ce Epic]
+Applies To : Tools / Pickaxe, Axe, Spade
+Maxs Levels : IX / 9 
+
+R. TITAN TRAP
+Fungsi : Enchant Heroik. kesempatan untuk memberikan efek perlambatan yang lebih tahan lama. membutuhkan Trap III untuk memakainya. [Ce Epic]
+Applies To : Swords
+Maxs Levels : III / 3
+
+S. BIDIRECTIONAL TELEPORTATION
+Fungsi : Enchant Heroik. kesempatan untuk menyeret musuh ke arah Anda
+Applies To : Bow
+Maxs Levels : IV / 4
+
+T. MASTER BLACKSMITH
+Fungsi : Kesempatan untuk memulihkan armor terrusakmu sebanyak 2-3 durabilitas setiap kali kamu menyerang pemain, tetapi ketika aktif, seranganmu akan memberikan damage antara 75%-100%. Membutuhkan Enchantment Blacksmith V pada item untuk memakainya. [Ce Legendary]
+Applies To : Axe
+Maxs Levels : V / 5
+
+U. VENGEFUL DIMNISH
+Fungsi :  Memastikan serangan berikutnya hanya memberikan 50% kerusakan yang ditimbulkan, dan kelebihannya akan dikembalikan kepada penyerang. Membutuhkan enchantment Diminish VI pada item untuk memakainya. [Ce Legendary]
+Applies To : Chestplate
+Maxs Levels : VI / 6
+
+V. ALIENT IMPLANTS
+Fungsi : Sembuhkan 2x HP Implant normal, dan pada level maksimal, semua kehilangan rasa lapar dinonaktifkan. Diperlukan Implant III. [Ce Epik]
+Applies To : Helmet
+Maxs Levels : III / 3
+
+W. ETHEREAL DODGE
+Fungsi : Peningkatan proc rate dibandingkan dodge normal, dengan peluang kecil untuk mendapatkan kecepatan V selama beberapa detik setelah dodge berhasil. Membutuhkan Dodge V. [Ce Epic]
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : I / 1
+
+X. PALADIN ARMORED
+Fungsi : Meniadakan 10+5 kerusakan / damage pedang musuh per level. Kesempatan untuk diberkati setiap kali terkena pedang musuh. Membutuhkan Armored IV. [Ce Legendary]
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : IV / 4
+
+Y. DEMONIC LIFESTEAL
+Fungsi : menyembuhkan lebih banyak HP dengan tingkat yang jauh lebih tinggi dibandingkan dengan lifesteal normal.membutuhkan Lifesteal V.[Ce Legendary]
+Applies To : Swords
+Maxs Levels : V / 5
+
+Z. DEEP BLEED
+Fungsi : Heroic Enchantment. Kesempatan untuk memengaruhi musuh dengan peningkatan kelambatan dan memberikan damage lebih besar. Membutuhkan Bleed VI. [Ce Epic]
+Applies To : Axe
+Maxs Levels : VI / 6
+
+A. SHADOW ASSASIN 
+Fungsi : Heroic Enchantment. Semakin dekat Anda dengan musuh, semakin besar kerusakan yang Anda berikan (hingga 1,875x). Namun, jika Anda berada lebih dari 2 blok jauhnya, kerusakan yang Anda berikan akan lebih kecil dari biasanya. Membutuhkan Assassin V. [Ce Epic]
+Applies To : Swords
+Maxs Levels : V / 5
+
+B. ROGUE
+Fungsi : Active Soul Enchant. kesempatan untuk memberikan kerusakan / damage hingga 2,0x
+Applies To : Axe
+Maxs Levels : III / 3
+
+C. SABOTAGE
+Fungsi : An active soul enchantment yang memberikan kesempatan untuk memblokir Rocket Escape dan Guided Escape Rocket pemain musuh dari Aktivasi.
+Applies To : Swords
+Maxs Levels : V / 5
+
+D. NATURES WRATH
+Fungsi : membekukan sementara semua musuh di area luas di sekitar Anda, mendorong mereka mundur dan menimbulkan kerusakan / damage alam besar-besaran. 75 souls per use.
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : IV / 4
+
+E. PHOENIX
+Fungsi : serangan yang biasanya akan membunuhmu malah akan menyembuhkanmu hingga HP penuh. hanya dapat diaktifkan sekali setiap beberapa menit. 500 souls per use.
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : III / 3
+
+F. TELEBLOCK
+Fungsi : Active Soul Enchant. Busur Anda terpesona dengan sihir pemblokiran Enderpearl. Ada kemungkinan pemain yang rusak tidak akan dapat menggunakan Enderpearl hingga 20 detik dan akan kehilangan hingga 15 Enderpearl dari inventory mereka.
+Applies To : Bow
+Maxs Levels : V / 5
+
+G. SOUL TRAP
+Fungsi : Active soul enchant. Senjatamu dipenuhi dengan sihir penyegel, dan memiliki peluang untuk menonaktifkan/meniadakan semua pesona jiwa musuhmu saat terkena selama (level x 4) detik. 2 souls per detik.
+Applies To : Weapons / Axe, Sword
+Maxs Levels : III / 3
+
+H. IMMORTAL
+Fungsi : Passive Soul Enchant. Kesempatan untuk mencegah armor Anda menerima kerusakan daya tahan, sebagai ganti soul. 5 souls per penggunaan.
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : IV / 4
+
+I. DIVINE IMMOLATION
+Fungsi : Active soul enchant. Peluang bagi pedangmu untuk dipenuhi dengan api suci, mengubah semua serangan fisikmu menjadi mantra area efek dan menyalakan api suci ke semua musuh di sekitar. 75 souls per penggunaan.
+Applies To : Swords
+Maxs Levels : IV / 4
+
+J. PARADOX
+Fungsi : Passive soul enchant. menyembuhkan semua sekutu terdekat di area yang luas di sekitar Anda sebesar sebagian dari semua kerusakan / damage yang dialami Anda.
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : V / 5
+
+K. SOULGRIND
+Fungsi : kesempatan acak untuk mendapatkan souls dengan membunuh monster.
+Applies To : Swords
+Maxs Levels : III / 3
+
+L. NEUTRALIZE
+Fungsi : kesempatan untuk menonaktifkan semua enchant pertahanan musuh selama 7 detik. efek ini dapat dikombinasikan dengan Silence IV [Ce Legendary]
+Applies To : Swords
+Maxs Levels : V / 5
+
+M. HALLOWEENIFY
+Fungsi : kesempatan untuk mengganti helm lawan Anda menjadi labu untuk waktu yang singkat.
+Applies To : Weapon / Swords, Axe
+Maxs Levels : V / 5
+
+N. MARK OF THE BEST
+Fungsi : Setelah musuh terkena tanda tersebut, semua kerusakan / damage yang masuk akan meningkat 2x lipat hingga 5 detik.
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : VI / 6
+
+O. HORRIFY
+Fungsi : kesempatan untuk memberikan HORROR pada musuh dalam radius 32x32.
+Applies To : Armour / Helmet, Chestplate, Leggings, Boots
+Maxs Levels : IV / 4
+
+P. CHAIN LIFESTEAL
+Fungsi : kesempatan untuk memulihkan darah dari musuh di dekat Anda yang targetnya rusak berdasarkan level
+Applies To : Chestplate
+Maxs Levels : II / 2
+
+Q. SOUL SIPHONE
+Fungsi : proc'ing pada peristiwa damage keluar, pesona ini menyedot soul dan daya tahan dari musuh dalam jumlah besar!
+Applies To : Boots
+Maxs Levels : IV / 4
+
+Note : 
+[SOUL SIPHONE] Sengaja tidak dimasukkan karena [TIDAK BERGUNA]
